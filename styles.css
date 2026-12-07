@@ -749,6 +749,10 @@ footer {
   background: #000;
 }
 
+.video-modal.is-vertical {
+  width: min(90vw, calc(78vh * 9 / 16));
+}
+
 .modal-close {
   position: absolute;
   top: 0;

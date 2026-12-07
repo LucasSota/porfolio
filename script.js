@@ -26,10 +26,12 @@ const closeVideo = () => {
   modalVideo.removeAttribute("src");
   modalVideo.load();
   document.body.classList.remove("modal-open");
+  modal.classList.remove("is-vertical");
 };
 
 document.querySelectorAll("[data-video]").forEach((project) => {
   project.addEventListener("click", () => {
+    modal.classList.toggle("is-vertical", project.dataset.orientation === "vertical");
     modalVideo.src = project.dataset.video;
     modal.showModal();
     document.body.classList.add("modal-open");
